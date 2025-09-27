@@ -1,0 +1,1736 @@
+.main-menu,
+.main-menu * {
+  box-sizing: border-box;
+}
+.main-menu {
+  background: #efefef;
+  height: 4411px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-24 {
+  background: #fbfbff;
+  width: 1440px;
+  height: 1690px;
+  position: absolute;
+  left: 0px;
+  top: 2722px;
+}
+.rectangle-3 {
+  background: #ffffff;
+  border-radius: 20px;
+  width: 1392px;
+  height: 203px;
+  position: absolute;
+  left: 32px;
+  top: 9px;
+}
+.div {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3719px;
+  width: 311px;
+}
+.div2 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3824px;
+  width: 261px;
+}
+.div3 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3659px;
+}
+.div4 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3503px;
+}
+.div5 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3542px;
+}
+.iron-card {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3581px;
+}
+.whats-app {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 112px;
+  top: 3108px;
+  width: 279px;
+}
+.telegram {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 1005px;
+  top: 3100px;
+  width: 242px;
+}
+.div6 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 112px;
+  top: 2898px;
+  width: 282px;
+}
+.alash-club {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 1238px;
+  top: 169px;
+}
+.div7 {
+  position: absolute;
+  inset: 0;
+}
+.group-3 {
+  width: 20.23px;
+  height: 20px;
+  position: static;
+}
+.ellipse-2 {
+  background: #0093dd;
+  border-radius: 50%;
+  width: 20.23px;
+  height: 20px;
+  position: absolute;
+  left: 39.5px;
+  top: 20px;
+}
+.group-2 {
+  width: 20.23px;
+  height: 20px;
+  position: absolute;
+  left: 40px;
+  top: 20px;
+  overflow: visible;
+}
+.alash-bank {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: absolute;
+  left: 64px;
+  top: 20px;
+  width: 90.01px;
+}
+._6767 {
+  color: #100e09;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: absolute;
+  left: 210px;
+  top: 20px;
+  width: 44.5px;
+}
+.phone {
+  width: 20.23px;
+  height: 20px;
+  position: absolute;
+  left: 187px;
+  top: 20px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, 1);
+  object-fit: cover;
+}
+.location {
+  width: 20.23px;
+  height: 20px;
+  position: absolute;
+  left: 287px;
+  top: 20px;
+  object-fit: cover;
+}
+.div8 {
+  color: #100e09;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 410px;
+  position: absolute;
+  left: 310px;
+  top: 20px;
+}
+.rectangle-10 {
+  background: #002e5d;
+  border-radius: 50px;
+  border-style: solid;
+  border-color: #fbfbff;
+  border-width: 1px;
+  width: 132.79px;
+  height: 32.07px;
+  position: absolute;
+  left: 771px;
+  top: 20px;
+}
+.div9 {
+  color: #fbfbff;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: absolute;
+  left: 784px;
+  top: 27px;
+  width: 117px;
+  height: 18px;
+  -webkit-text-stroke: 0.20000000298023224px #fbfbff;
+}
+.credit-cards {
+  width: 119px;
+  height: 70px;
+  position: absolute;
+  left: 804px;
+  top: 83px;
+  object-fit: cover;
+}
+.group-4 {
+  width: 4.89px;
+  height: 6.52px;
+  position: absolute;
+  left: 872.73px;
+  top: 95.06px;
+  overflow: visible;
+}
+.alash-bank2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 5px;
+  font-weight: 400;
+  position: absolute;
+  left: 842px;
+  top: 106.84px;
+  width: 28.07px;
+  transform-origin: 0 0;
+  transform: rotate(-20.523deg) scale(1, 1);
+}
+.mobile-credit-card-and-money {
+  width: 271px;
+  height: 81px;
+  position: absolute;
+  left: 21px;
+  top: 72px;
+  object-fit: cover;
+}
+.alash-bank3 {
+  color: #fcffff;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 3px;
+  font-weight: 400;
+  position: absolute;
+  left: 104px;
+  top: 120.94px;
+  width: 23.15px;
+  transform-origin: 0 0;
+  transform: rotate(-7.294deg) scale(1, 1);
+}
+.group-5 {
+  width: 3.06px;
+  height: 4.07px;
+  position: absolute;
+  left: 99.03px;
+  top: 121.92px;
+  overflow: visible;
+}
+._1 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-11 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 430.97px;
+  height: 520px;
+  position: absolute;
+  left: 16px;
+  top: 520px;
+}
+.div10 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "Fjord-One", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 34.74px;
+  top: 1005.07px;
+  width: 160.75px;
+  height: 20.96px;
+}
+._16-8-100 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "Federo-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 35px;
+  top: 626px;
+  width: 278px;
+  height: 54px;
+}
+.div11 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  position: absolute;
+  left: 34.74px;
+  top: 529.98px;
+  width: 343.2px;
+  height: 115.78px;
+}
+.room-with-corner-office-desk-and-light-from-window {
+  width: 315.58px;
+  height: 305.41px;
+  position: absolute;
+  left: 144.42px;
+  top: 722.61px;
+  object-fit: cover;
+}
+._2 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-17 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 260px;
+  position: absolute;
+  left: 494px;
+  top: 780px;
+}
+.div12 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 518px;
+  top: 840px;
+}
+.div13 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 528px;
+  top: 1002px;
+}
+.div14 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  position: absolute;
+  left: 516px;
+  top: 795px;
+}
+.phone-and-credit-card {
+  width: 202px;
+  height: 164px;
+  position: absolute;
+  left: 687px;
+  top: 861px;
+  object-fit: cover;
+}
+.group-42 {
+  width: 5.1px;
+  height: 6.13px;
+  position: absolute;
+  left: 752.03px;
+  top: 1000.09px;
+  overflow: visible;
+}
+.alash-bank4 {
+  color: #fbfbff;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 6px;
+  font-weight: 400;
+  position: absolute;
+  left: 731.84px;
+  top: 969.86px;
+  width: 38.55px;
+  transform-origin: 0 0;
+  transform: rotate(55.5deg) scale(1, 1);
+}
+._3 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-16 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 226px;
+  position: absolute;
+  left: 494px;
+  top: 520px;
+}
+.div15 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  position: absolute;
+  left: 525px;
+  top: 530px;
+}
+.div16 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 525px;
+  top: 701px;
+}
+._7-000-000 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 525px;
+  top: 571px;
+}
+.blue-credit-card-front {
+  width: 262px;
+  height: 100px;
+  position: absolute;
+  left: 678px;
+  top: 617px;
+  object-fit: cover;
+}
+.group-6 {
+  width: 6.12px;
+  height: 8.15px;
+  position: absolute;
+  left: 756.18px;
+  top: 623.02px;
+  overflow: visible;
+}
+.div17 {
+  color: #fbfbff;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 7px;
+  font-weight: 400;
+  position: absolute;
+  left: 823.59px;
+  top: 627px;
+  width: 46.17px;
+  transform-origin: 0 0;
+  transform: rotate(3.385deg) scale(1, 1);
+}
+.alash-bank5 {
+  color: #fcffff;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 7px;
+  font-weight: 400;
+  position: absolute;
+  left: 765.59px;
+  top: 623px;
+  width: 46.17px;
+  transform-origin: 0 0;
+  transform: rotate(3.385deg) scale(1, 1);
+}
+._4 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-15 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 226px;
+  position: absolute;
+  left: 976px;
+  top: 520px;
+}
+.fx {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  position: absolute;
+  left: 1006px;
+  top: 530px;
+}
+.div18 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 1007px;
+  top: 565px;
+  width: 236px;
+}
+.div19 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 1007px;
+  top: 709px;
+}
+.online-money-transfer-and-exchange {
+  width: 237px;
+  height: 247px;
+  position: absolute;
+  left: 1153px;
+  top: 522px;
+  object-fit: cover;
+}
+._5 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-14 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 260px;
+  position: absolute;
+  left: 976px;
+  top: 780px;
+}
+.div20 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  position: absolute;
+  left: 1000.24px;
+  top: 790.12px;
+  width: 378.43px;
+  height: 58.68px;
+}
+.money-safe-with-banknotes-coins-and-gold-bars {
+  width: 110px;
+  height: 65.76px;
+  position: absolute;
+  left: 1018px;
+  top: 911.52px;
+  object-fit: cover;
+}
+.wad-of-money {
+  width: 174px;
+  height: 144.67px;
+  position: absolute;
+  left: 1381px;
+  top: 872.06px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+  object-fit: cover;
+}
+._8-bcc-kz {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 999px;
+  top: 861.9px;
+  width: 224px;
+  height: 34.4px;
+}
+.div21 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "TrebuchetMs-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 1007px;
+  top: 1007.63px;
+  width: 140px;
+  height: 17.2px;
+}
+.rectangle-12 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 555px;
+  height: 1064px;
+  position: absolute;
+  left: 185px;
+  top: 2411px;
+  transform-origin: 0 0;
+  transform: rotate(--360deg) scale(1, 1);
+}
+._3-97 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 1137px;
+  top: 2303px;
+}
+._540-00-540-50 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 957px;
+  top: 2051px;
+}
+._545-00-544-50 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 1129px;
+  top: 2051px;
+}
+._1-1 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 688px;
+  top: 2303px;
+}
+.jpy-kzt {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 296px;
+  top: 2325px;
+}
+.eur-kzt {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 296px;
+  top: 2215px;
+}
+.usd-kzt {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 296px;
+  top: 2073px;
+}
+.div22 {
+  color: #100e09;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 442px;
+  top: 20px;
+  width: 129px;
+}
+.div23 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 1332px;
+  top: 17px;
+}
+.div24 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 1268px;
+  top: 16px;
+}
+.div25 {
+  color: #002e5d;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: absolute;
+  left: 919px;
+  top: 24px;
+  width: 80px;
+  height: 28px;
+  -webkit-text-stroke: 0.20000000298023224px #002e5d;
+}
+.div26 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 109px;
+  top: 169px;
+}
+.div27 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 338px;
+  top: 169px;
+}
+.div28 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 578px;
+  top: 169px;
+}
+.div29 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 1029px;
+  top: 169px;
+}
+.image-1 {
+  width: 142px;
+  height: 85px;
+  position: absolute;
+  left: 323px;
+  top: 68px;
+  object-fit: cover;
+  aspect-ratio: 142/85;
+}
+.phone-with-a-financial-growth-graph {
+  width: 98px;
+  height: 98px;
+  position: absolute;
+  left: 591px;
+  top: 69px;
+  object-fit: cover;
+}
+.div30 {
+  color: #000000;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 823px;
+  top: 169px;
+}
+.real-estate-purchase {
+  width: 125px;
+  height: 125px;
+  position: absolute;
+  left: 1024.62px;
+  top: 36.35px;
+  transform-origin: 0 0;
+  transform: rotate(14.488deg) scale(1, 1);
+  object-fit: cover;
+}
+.div31 {
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 534px;
+  top: 351px;
+}
+.div-31-span {
+  color: #0093dd;
+}
+.div-31-span2 {
+  color: #000000;
+}
+.div32 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "Platypi-Regular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: absolute;
+  left: 304px;
+  top: 423px;
+}
+.rectangle-18 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 269px;
+  position: absolute;
+  left: 16px;
+  top: 1260px;
+}
+.rectangle-21 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 269px;
+  position: absolute;
+  left: 976px;
+  top: 1260px;
+}
+.rectangle-19 {
+  background: #fbfbff;
+  border-radius: 30px;
+  width: 448px;
+  height: 269px;
+  position: absolute;
+  left: 496px;
+  top: 1260px;
+}
+.div33 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 595px;
+  top: 1125px;
+  width: 249px;
+  height: 57px;
+}
+._18-08-2025 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 40px;
+  top: 1275px;
+}
+._23-09-2025 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 522px;
+  top: 1275px;
+}
+._19-09-2025 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 1008px;
+  top: 1275px;
+}
+.div34 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  position: absolute;
+  left: 40px;
+  top: 1301px;
+  width: 400px;
+  -webkit-text-stroke: 0.5px #000000;
+}
+.div35 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 40px;
+  top: 1499px;
+  width: 98px;
+  height: 21px;
+  -webkit-text-stroke: 0.10000000149011612px #0093dd;
+}
+.div36 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 1008px;
+  top: 1498px;
+  width: 98px;
+  height: 21px;
+  -webkit-text-stroke: 0.10000000149011612px #0093dd;
+}
+.div37 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 522px;
+  top: 1498px;
+  width: 98px;
+  height: 21px;
+  -webkit-text-stroke: 0.10000000149011612px #0093dd;
+}
+.back {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 125px;
+  top: 1500px;
+  transform-origin: 0 0;
+  transform: rotate(-360deg) scale(1, 1);
+  object-fit: contain;
+}
+.back2 {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 610px;
+  top: 1500px;
+  transform-origin: 0 0;
+  transform: rotate(-360deg) scale(1, 1);
+  object-fit: contain;
+}
+.back3 {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 1095px;
+  top: 1500px;
+  transform-origin: 0 0;
+  transform: rotate(-360deg) scale(1, 1);
+  object-fit: contain;
+}
+._2025-24 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  position: absolute;
+  left: 522px;
+  top: 1301px;
+  width: 397px;
+  -webkit-text-stroke: 0.5px #000000;
+}
+.alash-bank6 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  position: absolute;
+  left: 1008px;
+  top: 1301px;
+  width: 384px;
+  -webkit-text-stroke: 0.5px #000000;
+}
+.rectangle-22 {
+  background: #0093dd;
+  border-radius: 15px;
+  width: 398px;
+  height: 63px;
+  position: absolute;
+  left: 518px;
+  top: 1565px;
+}
+.rectangle-23 {
+  background: #0093dd;
+  border-radius: 15px;
+  width: 303px;
+  height: 63px;
+  position: absolute;
+  left: 578px;
+  top: 2461px;
+}
+.div38 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 560px;
+  top: 1585px;
+}
+.div39 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 543px;
+  top: 1772px;
+}
+.alash-bank7 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  position: absolute;
+  left: 217px;
+  top: 1872px;
+}
+._24-09-2025 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 217px;
+  top: 1935px;
+}
+.div40 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 217px;
+  top: 1984px;
+}
+.div41 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: absolute;
+  left: 968px;
+  top: 1984px;
+}
+.div42 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  position: absolute;
+  left: 1128px;
+  top: 1984px;
+}
+.usa {
+  height: auto;
+  position: absolute;
+  left: 217px;
+  top: 2073px;
+  overflow: visible;
+}
+.xxl {
+  height: auto;
+  position: absolute;
+  left: 217px;
+  top: 2193px;
+  overflow: visible;
+}
+.japan {
+  height: auto;
+  position: absolute;
+  left: 217px;
+  top: 2313px;
+  overflow: visible;
+}
+.div43 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  position: absolute;
+  left: 602px;
+  top: 2474px;
+}
+._12 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 217px;
+  top: 2137px;
+}
+._13 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 217px;
+  top: 2255px;
+}
+._14 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 217px;
+  top: 2374px;
+}
+._10-000-10-000 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 680px;
+  top: 2184px;
+}
+._10-000-10-0002 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 680px;
+  top: 2051px;
+}
+._3-64 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 957px;
+  top: 2303px;
+}
+._3-60 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 957px;
+  top: 2347px;
+}
+._4-01 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 1138px;
+  top: 2349px;
+  width: 62px;
+  height: 40px;
+}
+._635-00-635-50 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 957px;
+  top: 2184px;
+}
+._641-00-640-50 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Medium", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  position: absolute;
+  left: 1129px;
+  top: 2184px;
+}
+.div44 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 32px;
+  top: 2770px;
+}
+.phone2 {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 32px;
+  top: 2846px;
+  object-fit: cover;
+}
+._67672 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 112px;
+  top: 2846px;
+}
+._7667 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 582px;
+  top: 2846px;
+}
+.depositphotos-87137086-stock-illustration-support-manager-flat-icon-1 {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 472px;
+  top: 2846px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+._08-00-00-00-09-00-19-00 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 552px;
+  top: 2898px;
+  width: 267px;
+  height: 134px;
+}
+.info-alash-bank-kz {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 992px;
+  top: 2846px;
+}
+.div45 {
+  color: #7a7a7a;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 992px;
+  top: 2898px;
+}
+.div46 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 120px;
+  top: 3331px;
+}
+.div47 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3387px;
+  width: 158px;
+  height: 26px;
+}
+.div48 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3425px;
+}
+.div49 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3464px;
+  width: 360px;
+}
+.div50 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3680px;
+}
+.line-1 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #bababa;
+  border-width: 1px 0 0 0;
+  width: 1320px;
+  height: 0px;
+  position: absolute;
+  left: 60px;
+  top: 3246px;
+  transform-origin: 0 0;
+  transform: rotate(0.081deg) scale(1, 1);
+}
+.line-2 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #bababa;
+  border-width: 1px 0 0 0;
+  width: 1320px;
+  height: 0px;
+  position: absolute;
+  left: 60px;
+  top: 3917px;
+  transform-origin: 0 0;
+  transform: rotate(0.081deg) scale(1, 1);
+}
+.div51 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 583px;
+  top: 3331px;
+}
+.div52 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 583px;
+  top: 3387px;
+}
+.div53 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 583px;
+  top: 3426px;
+}
+.div54 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 583px;
+  top: 3465px;
+}
+.alash-bank8 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 583px;
+  top: 3504px;
+}
+.open-api {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 583px;
+  top: 3543px;
+}
+.div55 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 583px;
+  top: 3582px;
+}
+.div56 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 1054px;
+  top: 3331px;
+  width: 136px;
+}
+.div57 {
+  color: #0093dd;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3380px;
+  width: 184px;
+}
+.div58 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3620px;
+}
+.div59 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3419px;
+  width: 364px;
+}
+.div60 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3458px;
+  width: 326px;
+}
+.div61 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3536px;
+  width: 387px;
+}
+.alash-bank-journal {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3602px;
+  width: 250px;
+}
+.div62 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3641px;
+  width: 296px;
+}
+.div63 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3758px;
+  width: 329px;
+}
+._03-02-2020-1-2-25-195-34-2000-2025-alash-bank {
+  color: #909093;
+  text-align: center;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 4237px;
+  width: 1247px;
+}
+.instagram {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  left: 170px;
+  top: 4086px;
+  object-fit: cover;
+}
+.you-tube {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  left: 510px;
+  top: 4086px;
+  object-fit: cover;
+}
+.facebook-circled {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  left: 1180px;
+  top: 4086px;
+  object-fit: cover;
+}
+.div64 {
+  color: #1d1d1e;
+  text-align: left;
+  font-family: "SourceSerif4-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 426px;
+  top: 3969px;
+}
+.group-32 {
+  position: absolute;
+  inset: 0;
+}
+.ellipse-22 {
+  background: #0093dd;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 50px;
+  top: 4311px;
+}
+.group-22 {
+  width: 30.58px;
+  height: 40.73px;
+  position: absolute;
+  left: 59.83px;
+  top: 4315.58px;
+  overflow: visible;
+}
+.telegram-app {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  left: 850px;
+  top: 4086px;
+  object-fit: cover;
+}
+.alash-bank9 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-Regular", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  position: absolute;
+  left: 107px;
+  top: 4319px;
+}
+.image-2 {
+  width: 17px;
+  height: 17px;
+  position: absolute;
+  left: 231px;
+  top: 4328px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.online-investment-app-making-profit {
+  width: 152px;
+  height: 99px;
+  position: absolute;
+  left: 1215px;
+  top: 63px;
+  object-fit: cover;
+}
+.go-back {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 1380px;
+  top: 18px;
+  transform-origin: 0 0;
+  transform: rotate(90 deg) scale(1, 1);
+  object-fit: contain;
+}
+.div65 {
+  color: #000000;
+  text-align: left;
+  font-family: "SourceSerif4-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1054px;
+  top: 3497px;
+  width: 387px;
+}
+.whats-app2 {
+  width: 60px;
+  height: 1px;
+  position: absolute;
+  left: 37px;
+  top: 3248px;
+  object-fit: cover;
+}
+.telegram-app2 {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 912px;
+  top: 3106px;
+  object-fit: cover;
+}
+.glasses {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 1211px;
+  top: 19px;
+  object-fit: cover;
+}
+.mail {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 912px;
+  top: 2846px;
+  object-fit: cover;
+}
+.whats-app3 {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 32px;
+  top: 3106px;
+  object-fit: cover;
+}
+
